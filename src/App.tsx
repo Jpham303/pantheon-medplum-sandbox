@@ -14,6 +14,7 @@ import { PatientPage } from './pages/PatientPage';
 import { ResourcePage } from './pages/ResourcePage';
 import { ResourceCreatePage } from './pages/ResourceCreatePage';
 import { SignInPage } from './pages/SignInPage';
+import { Title } from '@mantine/core';
 
 export function App(): JSX.Element | null {
   const medplum = useMedplum();
@@ -25,14 +26,15 @@ export function App(): JSX.Element | null {
 
   return (
     <AppShell
-      logo={<Logo size={24} />}
+      logo={<Title order={3}>Pantheon</Title>}
       menus={[
         {
-          title: 'My Links',
+          title: 'Front Desk',
           links: [{ icon: <IconUser />, label: 'Patients', href: '/' }],
         },
       ]}
     >
+    
       <ErrorBoundary>
         <Suspense fallback={<Loading />}>
           <Routes>
