@@ -25,7 +25,7 @@ export function HomePage(): JSX.Element {
         Welcome <ResourceName value={profile} link />
       </Title>
       <SearchControl
-        search={{ resourceType: 'Patient', fields: ['name', 'birthdate', 'gender'] }}
+        search={{ resourceType: 'Patient', fields: ['name', 'identifier', 'birthdate', 'gender'] }}
         onClick={(e) => navigate(`/${getReferenceString(e.resource)}`)}
         onNew={() => navigate('/Patient/new')}
       />
