@@ -14,6 +14,7 @@ import { PatientPage } from './pages/PatientPage';
 import { ResourcePage } from './pages/ResourcePage';
 import { ResourceCreatePage } from './pages/ResourceCreatePage';
 import { SignInPage } from './pages/SignInPage';
+import { SchedulePage } from './pages/SchedulePage';
 import { Title } from '@mantine/core';
 
 export function App(): JSX.Element | null {
@@ -40,6 +41,7 @@ export function App(): JSX.Element | null {
           <Routes>
             <Route path="/" element={profile ? <HomePage /> : <LandingPage />} />
             <Route path="/signin" element={<SignInPage />} />
+            <Route path="/schedule" element={<SchedulePage />} />
             <Route path="/Patient/new" element={<ResourceCreatePage />} />
             <Route path="/Patient/:id" element={<PatientPage />}>
               <Route index element={<PatientOverview />} />
