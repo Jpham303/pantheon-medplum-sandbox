@@ -1,7 +1,7 @@
 // SPDX-FileCopyrightText: Copyright Orangebot, Inc. and Medplum contributors
 // SPDX-License-Identifier: Apache-2.0
-import { AppShell, ErrorBoundary, Loading, Logo, useMedplum, useMedplumProfile } from '@medplum/react';
-import { IconUser } from '@tabler/icons-react';
+import { AppShell, ErrorBoundary, Loading, useMedplum, useMedplumProfile } from '@medplum/react';
+import { IconCalendar, IconUser } from '@tabler/icons-react'
 import { Suspense } from 'react';
 import type { JSX } from 'react';
 import { Route, Routes } from 'react-router';
@@ -16,7 +16,6 @@ import { ResourceCreatePage } from './pages/ResourceCreatePage';
 import { SignInPage } from './pages/SignInPage';
 import { SchedulePage } from './pages/SchedulePage';
 import { Title } from '@mantine/core';
-import { IconCalendar, IconUser } from '@tabler/icons-react';
 
 export function App(): JSX.Element | null {
   const medplum = useMedplum();
