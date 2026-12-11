@@ -16,6 +16,7 @@ import { ResourceCreatePage } from './pages/ResourceCreatePage';
 import { SignInPage } from './pages/SignInPage';
 import { SchedulePage } from './pages/SchedulePage';
 import { Title } from '@mantine/core';
+import { IconCalendar, IconUser } from '@tabler/icons-react';
 
 export function App(): JSX.Element | null {
   const medplum = useMedplum();
