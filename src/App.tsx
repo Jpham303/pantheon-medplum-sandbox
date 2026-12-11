@@ -32,7 +32,10 @@ export function App(): JSX.Element | null {
       menus={[
         {
           title: 'Front Desk',
-          links: [{ icon: <IconUser />, label: 'Patients', href: '/' }],
+          links: [
+            { icon: <IconUser />, label: 'Patients', href: '/' },
+            { icon: <IconCalendar />, label: 'Schedule', href: '/schedule' },
+          ],
         },
       ]}
     >
