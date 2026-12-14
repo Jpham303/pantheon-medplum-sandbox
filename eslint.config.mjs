@@ -1,5 +1,6 @@
 // ESLint settings for Pantheon.
 // Starts from Medplum's shared rules, then adjusts them for this project.
+import { defineConfig } from 'eslint/config';
 import { medplumEslintConfig } from '@medplum/eslint-config';
 
 const pantheonOverrides = {
@@ -10,4 +11,4 @@ const pantheonOverrides = {
   },
 };
 
-export default [...medplumEslintConfig, pantheonOverrides];
+export default defineConfig([...medplumEslintConfig, pantheonOverrides]);
