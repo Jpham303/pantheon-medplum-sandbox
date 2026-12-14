@@ -1,5 +1,6 @@
 // ESLint settings for Pantheon.
 // Starts from Medplum's shared rules, then adjusts them for this project.
+// eslint-disable-next-line import/no-unresolved -- Node resolves this package export; eslint-plugin-import does not.
 import { defineConfig } from 'eslint/config';
 import { medplumEslintConfig } from '@medplum/eslint-config';
 
