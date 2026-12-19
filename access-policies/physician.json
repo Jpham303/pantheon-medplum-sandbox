@@ -1,0 +1,18 @@
+{
+  "resourceType": "AccessPolicy",
+  "name": "Pantheon - Physician",
+  "resource": [
+    { "resourceType": "Patient", "criteria": "Patient?_compartment=%organization", "interaction": ["read", "search", "update", "history", "vread"] },
+    { "resourceType": "Encounter", "criteria": "Encounter?_compartment=%organization", "interaction": ["create", "read", "search", "update", "history", "vread"] },
+    { "resourceType": "Observation", "criteria": "Observation?_compartment=%organization", "interaction": ["create", "read", "search", "update", "history", "vread"] },
+    { "resourceType": "AllergyIntolerance", "criteria": "AllergyIntolerance?_compartment=%organization", "interaction": ["create", "read", "search", "update", "history", "vread"] },
+    { "resourceType": "MedicationStatement", "criteria": "MedicationStatement?_compartment=%organization", "interaction": ["create", "read", "search", "update", "history", "vread"] },
+    { "resourceType": "Condition", "criteria": "Condition?_compartment=%organization", "interaction": ["create", "read", "search", "update", "history", "vread"] },
+    { "resourceType": "ClinicalImpression", "criteria": "ClinicalImpression?_compartment=%organization", "interaction": ["create", "read", "search", "update", "history", "vread"] },
+    { "resourceType": "Appointment", "criteria": "Appointment?_compartment=%organization", "interaction": ["read", "search"] },
+    { "resourceType": "Schedule", "interaction": ["read", "search"] },
+    { "resourceType": "Slot", "interaction": ["read", "search"] },
+    { "resourceType": "Practitioner", "interaction": ["read", "search"] },
+    { "resourceType": "Organization", "interaction": ["read", "search"] }
+  ]
+}
